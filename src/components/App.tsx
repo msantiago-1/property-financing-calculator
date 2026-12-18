@@ -33,7 +33,7 @@ export default function App() {
               onChange={(e) => {
                 const f = e.target.files?.[0];
                 if (!f) return;
-                importJson(f).then((loaded) => setInputs(loaded)),
+                importJson(f).then((loaded) => setInputs(loaded));
               }}
             />
             Import deal
